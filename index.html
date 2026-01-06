@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🍽️ Gourmet Bites</h1>
+        <p class="subtitle">Select a category to view our menu</p>
+
+        <div class="menu-buttons">
+            <button onclick="showMenu('Breakfast')">Breakfast</button>
+            <button onclick="showMenu('Lunch')">Lunch</button>
+            <button onclick="showMenu('Dinner')">Dinner</button>
+            <button onclick="showMenu('Drinks')">Drinks</button>
+        </div>
+
+        <div class="menu-box" id="menu">
+            <p>Choose a menu category above 👆</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
